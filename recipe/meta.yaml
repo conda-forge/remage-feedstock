@@ -22,7 +22,7 @@ requirements:
     - make
   host:
     - geant4
-    - geant4 11.3.* *qt_*
+    - geant4 11.3.*
     - bxdecay0
     - clhep
     - xerces-c
