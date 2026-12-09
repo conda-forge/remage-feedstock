@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.1"
+  version: "1.2.2"
 
 package:
   name: remage
@@ -9,14 +9,14 @@ package:
 
 source:
   url: https://github.com/legend-exp/remage/archive/v${{ version }}.tar.gz
-  sha256: f33b40339c4b81ef2ab1c75b4e83ca98e7e927e51137727e458bd177c4e742de
+  sha256: 45b6d96841f5540967037af838e24f33acddf0fd36b97ea942f529e7f6735cb7
 
 build:
   skip:
     - win
     - match(python, "<3.11")
     - not match(geant4, "11.3.*")
-  number: 4
+  number: 0
 
 requirements:
   build:
