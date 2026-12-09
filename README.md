@@ -21,7 +21,6 @@ specification languages include C++, GDML, and others. Once the geometry is
 provided, users can access a comprehensive suite of tools for common tasks,
 such as physics generation and standard output handling.
 
-
 Current build status
 ====================
 
