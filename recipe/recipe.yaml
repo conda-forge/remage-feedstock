@@ -16,7 +16,7 @@ build:
     - win
     - match(python, "<3.11")
     - not match(geant4, "11.3.*")
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -79,7 +79,7 @@ requirements:
 
 tests:
   - script:
-    - remage --version
+      - remage --version
 
 about:
   homepage: https://github.com/legend-exp/remage
