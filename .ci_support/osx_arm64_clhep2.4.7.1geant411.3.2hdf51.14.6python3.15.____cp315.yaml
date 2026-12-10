@@ -1,7 +1,7 @@
 MACOSX_SDK_VERSION:
 - '15.5'
 bxdecay0:
-- 1.2.1
+- 1.2.2
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
