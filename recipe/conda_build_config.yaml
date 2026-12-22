@@ -1,3 +1,11 @@
 # Workaround for https://github.com/conda-forge/opencv-feedstock/issues/493
 MACOSX_SDK_VERSION:       # [osx]
   - 15.5                  # [osx]
+
+# temporary workaround until we update to geant4 11.5.0.
+geant4:
+  - 11.3.2
+  - 11.4.3
+clhep:
+  - 2.4.7.1
+  - 2.4.7.2
